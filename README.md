@@ -19,7 +19,7 @@ Feel free to share the mod if you enjoy it but i am personally not promoting it 
 
 - `/srng checklist` shows every item with how many you dropped.
 - `/srng checklist unique` has a box to check for every item you have. It can also check them by itself.
-- `/srng checklists` opens a small screen with a button for each one.
+- `/srng checklists` opens a small screen with a button for both of the above incase of a misstype. 
 
 ## Install
 
